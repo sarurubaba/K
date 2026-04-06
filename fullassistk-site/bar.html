@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Serif+JP:wght@600&display=swap" rel="stylesheet">
+
+<title>LAST STAND</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Noto Sans JP', sans-serif;
+    color: white;
+    background: url("bar.jpg") center/cover no-repeat fixed;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(0,0,0,0.4);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+}
+
+.header img {
+    height: 35px;
+}
+
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-family: 'Noto Serif JP', serif;
+    font-size: 42px;
+}
+
+.section {
+    margin: 60px 20px;
+    padding: 60px 30px;
+    border-radius: 16px;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.2);
+    text-align: center;
+}
+
+h2 {
+    font-family: 'Noto Serif JP', serif;
+    border-left: 4px solid #b87333;
+    padding-left: 10px;
+    display: inline-block;
+    margin-bottom: 30px;
+}
+
+.insta-btn, .map-btn {
+    display: inline-block;
+    margin-top: 20px;
+    background: linear-gradient(135deg, #b87333, #8c5523);
+    padding: 12px 25px;
+    border-radius: 6px;
+    color: white;
+    text-decoration: none;
+}
+
+.map iframe {
+    width: 100%;
+    height: 320px;
+    border: none;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.back {
+    display: inline-block;
+    margin-top: 40px;
+    color: #b87333;
+    text-decoration: none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+    <img src="icon.png">
+    <div>LAST STAND</div>
+</div>
+
+<div class="hero">
+    <div>
+        <h1>LAST STAND</h1>
+        <p>静かな夜に、特別な一杯を。</p>
+    </div>
+</div>
+
+<div class="section">
+    <h2>コンセプト</h2>
+    <p>
+        日常から離れた落ち着いた空間で、ゆったりとした時間を。<br>
+        お一人様でも、大切な方とでも楽しめるBARです。
+    </p>
+</div>
+
+<div class="section">
+    <h2>店舗情報</h2>
+    <p>住所：札幌市中央区南6条西4丁目1 TM29ビル</p>
+    <p>営業時間：1:30〜（ご連絡いただければ調整可能）</p>
+    <p>定休日：年中無休</p>
+
+    <a href="https://www.instagram.com/bar.laststand?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="insta-btn">
+        Instagramを見る
+    </a>
+</div>
+
+<!-- マップ -->
+<div class="section map">
+    <h2>アクセス</h2>
+
+    <iframe
+        src="https://www.google.com/maps?q=43.05277219303615,141.35368247228146&z=18&output=embed">
+    </iframe>
+
+    <!-- ★追加ボタン -->
+    <a href="https://www.google.com/maps?q=43.05277219303615,141.35368247228146"
+       target="_blank"
+       class="map-btn">
+       Googleマップで開く
+    </a>
+
+</div>
+
+<div class="section">
+    <a href="index.html" class="back">← トップに戻る</a>
+</div>
+
+</body>
+</html>
